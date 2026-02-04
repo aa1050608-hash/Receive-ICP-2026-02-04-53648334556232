@@ -1,2 +1,5 @@
-# Receive-ICP-2026-02-04-53648334556232
-Receive ICP-2026-02-04 5:36:48.334556232 - created on ICP Ninja
+# Receiving ICP
+
+A canister demonstrating how to receive ICP tokens by generating account identifiers and checking balances on the ICP ledger.
+
+This canister can be deployed on [ICP Ninja](https://icp.ninja/projects/receive-icp) for quick testing and demonstration.
